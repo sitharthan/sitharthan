@@ -76,15 +76,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sitharthan&show_icons=true&theme=tokyonight&hide_border=true" alt="Sitharthan's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sitharthan&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-</div>
-
----
-
 ### 🤝 Connect With Me
 
 - 💼 **LinkedIn:** [linkedin.com/in/vksitharthan](https://linkedin.com/in/vksitharthan)
