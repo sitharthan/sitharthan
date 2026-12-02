@@ -22,7 +22,7 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 **Currently:** Senior Associate at **Cognizant Technology Solutions**, leading an 8-member frontend engineering team building scalable React/TypeScript web platforms and AI-driven solutions serving **5M+ monthly users**.
+- 🔭 **Currently:** Technology Architect at **Cognizant Technology Solutions**, leading an 8-member frontend engineering team building scalable React/TypeScript web platforms and AI-driven solutions serving **5M+ monthly users**.
 - 🏗️ **Specialization:** Micro-frontends, Next.js, Redux architecture, performance optimization, and accessible enterprise design systems.
 - 🌍 **Enterprise Impact:** Delivered mission-critical web experiences for global leaders including **JPMorgan Chase**, **Verizon**, **Molina Healthcare**, **Yum! Brands (KFC)**, **AT&T**, and **CenturyLink**.
 - 🛂 **Mobility & Availability:** **US Business Visa holder** based in Chennai, India — **available to join immediately**.
